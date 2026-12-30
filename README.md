@@ -19,7 +19,7 @@ It is not affiliated with the authors of Minit or with Devolver Digital. If you 
 You need Git, CMake 3.25, Ninja, Python 3 and a compiler for C++20. SDL3 is built with the game when the system does not have it.
 
 ```
-git clone <address of this repository>
+git clone https://github.com/Tornax/OpenMinit.git
 cd OpenMinit
 tools/import_game.py "/path/to/Minit"
 cmake --preset linux
