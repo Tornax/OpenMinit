@@ -1,0 +1,32 @@
+{
+    "version": 6,
+    "configurePresets": [
+        {
+            "name": "linux",
+            "displayName": "Linux",
+            "generator": "Ninja",
+            "binaryDir": "build/linux",
+            "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}
+        },
+        {
+            "name": "tests",
+            "displayName": "Linux with the tests",
+            "inherits": "linux",
+            "binaryDir": "build/tests",
+            "cacheVariables": {"MINIT_TESTS": "ON"}
+        },
+        {
+            "name": "windows",
+            "displayName": "Windows, from Linux with MinGW-w64",
+            "generator": "Ninja",
+            "binaryDir": "build/windows",
+            "toolchainFile": "cmake/windows.cmake",
+            "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}
+        }
+    ],
+    "buildPresets": [
+        {"name": "linux", "configurePreset": "linux"},
+        {"name": "tests", "configurePreset": "tests"},
+        {"name": "windows", "configurePreset": "windows"}
+    ]
+}

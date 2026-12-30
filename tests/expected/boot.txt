@@ -1,0 +1,2 @@
+# scenario, variant, steps, signal that ended it, sum of the steps
+0 0 700 0 1231cbbf4ad115ca

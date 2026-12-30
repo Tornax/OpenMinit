@@ -1,0 +1,99 @@
+#include "minit/game.h"
+
+namespace minit {
+
+void scrAchievements() {
+	self.ach_name[ACH_ADVENTURER] = "ADVENTURER";
+	self.ach_text[ACH_ADVENTURER] = "FIND YOUR FIRST ITEM";
+	self.ach_hide[ACH_ADVENTURER] = 0;
+	self.ach_name[ACH_COLLECTOR] = "COLLECTOR";
+	self.ach_text[ACH_COLLECTOR] = "FIND ALL ITEMS";
+	self.ach_hide[ACH_COLLECTOR] = 0;
+	self.ach_name[ACH_TREASURE_HUNTER] = "TREASURE HUNTER";
+	self.ach_text[ACH_TREASURE_HUNTER] = "FIND YOUR FIRST COIN";
+	self.ach_hide[ACH_TREASURE_HUNTER] = 0;
+	self.ach_name[ACH_TREASURE_HOARDER] = "TREASURE HOARDER";
+	self.ach_text[ACH_TREASURE_HOARDER] = "FIND ALL COINS";
+	self.ach_hide[ACH_TREASURE_HOARDER] = 0;
+	self.ach_name[ACH_FIRST_AIDER] = "FIRST AIDER";
+	self.ach_text[ACH_FIRST_AIDER] = "FIND YOUR FIRST HEART";
+	self.ach_hide[ACH_FIRST_AIDER] = 0;
+	self.ach_name[ACH_FULL_AIDER] = "FULL AIDER";
+	self.ach_text[ACH_FULL_AIDER] = "FIND ALL HEARTS";
+	self.ach_hide[ACH_FULL_AIDER] = 0;
+	self.ach_name[ACH_MARINE_ENTHUSIAST] = "MARINE ENTHUSIAST";
+	self.ach_text[ACH_MARINE_ENTHUSIAST] = "FIND YOUR FIRST TENTACLE";
+	self.ach_hide[ACH_MARINE_ENTHUSIAST] = 0;
+	self.ach_name[ACH_MARINE_BIOLOGIST] = "MARINE BIOLOGIST";
+	self.ach_text[ACH_MARINE_BIOLOGIST] = "FIND ALL TENTACLES";
+	self.ach_hide[ACH_MARINE_BIOLOGIST] = 0;
+	self.ach_name[ACH_BEST_FRIEND] = "BEST FRIEND";
+	self.ach_text[ACH_BEST_FRIEND] = "BRING A GIFT TO THE DOG";
+	self.ach_hide[ACH_BEST_FRIEND] = 1;
+	self.ach_name[ACH_DOG_WASHER] = "DOG WASHER";
+	self.ach_text[ACH_DOG_WASHER] = "WATER THE DOG";
+	self.ach_hide[ACH_DOG_WASHER] = 1;
+	self.ach_name[ACH_PATIENT] = "PATIENT";
+	self.ach_text[ACH_PATIENT] = "LISTEN TO THE OLD PERSON";
+	self.ach_hide[ACH_PATIENT] = 1;
+	self.ach_name[ACH_ARCHEOLOGIST] = "ARCHEOLOGIST";
+	self.ach_text[ACH_ARCHEOLOGIST] = "SOLVE ALL THE PUZZLES IN THE SECRET TEMPLE";
+	self.ach_hide[ACH_ARCHEOLOGIST] = 0;
+	self.ach_name[ACH_EXPLORER] = "EXPLORER";
+	self.ach_text[ACH_EXPLORER] = "FIND AND DEFEAT THE OASIS GHOST";
+	self.ach_hide[ACH_EXPLORER] = 0;
+	self.ach_name[ACH_EMPLOYEE_OF_THE_MONTH] = "EMPLOYEE OF THE MONTH";
+	self.ach_text[ACH_EMPLOYEE_OF_THE_MONTH] = "FIND ALL HOTEL GUESTS";
+	self.ach_hide[ACH_EMPLOYEE_OF_THE_MONTH] = 0;
+	self.ach_name[ACH_GHOST_HUNTER] = "GHOST HUNTER";
+	self.ach_text[ACH_GHOST_HUNTER] = "TALK TO MARY";
+	self.ach_hide[ACH_GHOST_HUNTER] = 1;
+	self.ach_name[ACH_SAFETY_INSPECTOR] = "SAFETY INSPECTOR";
+	self.ach_text[ACH_SAFETY_INSPECTOR] = "SHUT DOWN THE SWORD FACTORY";
+	self.ach_hide[ACH_SAFETY_INSPECTOR] = 0;
+	self.ach_name[ACH_TOURIST] = "TOURIST";
+	self.ach_text[ACH_TOURIST] = "VISIT THE ISLAND";
+	self.ach_hide[ACH_TOURIST] = 0;
+	self.ach_name[ACH_HOME_OWNER] = "HOME OWNER";
+	self.ach_text[ACH_HOME_OWNER] = "UNLOCK A NEW HOME";
+	self.ach_hide[ACH_HOME_OWNER] = 1;
+	self.ach_name[ACH_TRAVELER] = "TRAVELER";
+	self.ach_text[ACH_TRAVELER] = "USE A TELEVATOR";
+	self.ach_hide[ACH_TRAVELER] = 1;
+	self.ach_name[ACH_WORLD_TRAVELER] = "WORLD TRAVELER";
+	self.ach_text[ACH_WORLD_TRAVELER] = "USE ALL TELEVATORS";
+	self.ach_hide[ACH_WORLD_TRAVELER] = 1;
+	self.ach_name[ACH_PUNCTUAL] = "PUNCTUAL";
+	self.ach_text[ACH_PUNCTUAL] = "FIND AN ITEM, COIN, OR HEART WITH UNDER 1 SECOND LEFT";
+	self.ach_hide[ACH_PUNCTUAL] = 1;
+	self.ach_name[ACH_MINIT] = "MINIT";
+	self.ach_text[ACH_MINIT] = "COMPLETE THE GAME";
+	self.ach_hide[ACH_MINIT] = 0;
+	self.ach_name[ACH_ANOTHER_MINIT] = "ANOTHER MINIT";
+	self.ach_text[ACH_ANOTHER_MINIT] = "COMPLETE SECOND RUN";
+	self.ach_hide[ACH_ANOTHER_MINIT] = 1;
+	self.ach_name[ACH_HI_MY_NAME_IS_MARY] = "HI MY NAME IS MARY";
+	self.ach_text[ACH_HI_MY_NAME_IS_MARY] = "COMPLETE THE GAME WITH 100% OF THE ITEMS, COINS, AND HEARTS";
+	self.ach_hide[ACH_HI_MY_NAME_IS_MARY] = 1;
+	self.ach_name[ACH_PACIFIST] = "PACIFIST, SORT OF";
+	self.ach_text[ACH_PACIFIST] = "COMPLETE THE GAME WITHOUT KILLING ANY SNAKES";
+	self.ach_hide[ACH_PACIFIST] = 1;
+	self.ach_name[ACH_MINIMALIST] = "MINIMALIST";
+	self.ach_text[ACH_MINIMALIST] = "COMPLETE THE GAME IN 25 RUNS OR LESS";
+	self.ach_hide[ACH_MINIMALIST] = 1;
+	self.ach_name[ACH_CONNOISSEUR] = "CONNOISSEUR";
+	self.ach_text[ACH_CONNOISSEUR] = "PLAY SOME REAL MUSIC";
+	self.ach_hide[ACH_CONNOISSEUR] = 1;
+	self.ach_name[ACH_LEGEND] = "LEGEND";
+	self.ach_text[ACH_LEGEND] = "GET ALL OTHER ACHIEVEMENTS";
+	self.ach_hide[ACH_LEGEND] = 0;
+	self.ach_max = 28;
+	self.achs = 0;
+	var i = 0;
+	for (int count = repeats(30); count > 0; count--) {
+		self.ach_have[i] = 0;
+		i += 1;
+	}
+}
+
+}  // namespace minit

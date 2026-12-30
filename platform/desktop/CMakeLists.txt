@@ -1,0 +1,11 @@
+file(GLOB DESKTOP_SOURCES CONFIGURE_DEPENDS *.cpp)
+add_executable(OpenMinit WIN32 ${DESKTOP_SOURCES} ${MINIT_OBJECTS})
+target_include_directories(OpenMinit PRIVATE . ../../engine)
+target_link_libraries(OpenMinit PRIVATE minit_options SDL3::SDL3 ${ZLIB})
+set_target_properties(OpenMinit PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
+if(MINGW)
+    enable_language(RC)
+    target_sources(OpenMinit PRIVATE icon/icon.rc)
+    # A single file that needs nothing else
+    target_link_options(OpenMinit PRIVATE -static)
+endif()

@@ -1,0 +1,16 @@
+# Files of the game, which must never be committed
+/baserom/*
+!/baserom/README.md
+!/baserom/files.sha256
+*.win
+*.ogg
+*.csv
+*.apk
+
+# Made by the build
+/build/
+__pycache__/
+
+# Keys
+*.keystore
+*.jks
